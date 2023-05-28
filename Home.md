@@ -14,6 +14,14 @@ Welcome to the Display_1.8D_ST7735S wiki!
 # Configuration → DMA Settings
 # Click Add Button → Select SPI1_TX
 # Set PB0, PB1 AND PB10 to GPIO_Output.
+Подключение: LED - 3.3V
+SCK - SPI1_SCK (В случае, если используется SPI1)
+SDA - SPI1_MOSI (В случае, если используется SPI1)
+В случае смены SPI на другой, следует изменить в библиотеке название spi порта.
+A0 ИЛИ DC - B0 RESET - B1 CS - B10 (При смене этой группы контактов, так же изменить в define библиотеке назначение портов)
+GND - GND
+VCC - 3.3V
+
 main() функция на случай удаления оригинальной статьи:
 
 `/* USER CODE BEGIN Includes */
@@ -85,10 +93,4 @@ main() функция на случай удаления оригинально�
   ILI9341_DrawPixel(100, 100, BLACK);
   HAL_Delay(1000);
   /* USER CODE END 2 */`
-Подключение: LED - 3.3V
-SCK - SPI1_SCK (В случае, если используется SPI1)
-SDA - SPI1_MOSI (В случае, если используется SPI1)
-В случае смены SPI на другой, следует изменить в библиотеке название spi порта.
-A0 ИЛИ DC - B0 RESET - B1 CS - B10 (При смене этой группы контактов, так же изменить в define библиотеке назначение портов)
-GND - GND
-VCC - 3.3V
+
