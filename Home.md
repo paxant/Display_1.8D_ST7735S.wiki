@@ -15,6 +15,7 @@ Welcome to the Display_1.8D_ST7735S wiki!
 # Click Add Button → Select SPI1_TX
 # Set PB0, PB1 AND PB10 to GPIO_Output.
 main() функция на случай удаления оригинальной статьи:
+
 `/* USER CODE BEGIN Includes */
 #include "ILI9341_STM32_Driver.h"
 #include "ILI9341_GFX.h"
